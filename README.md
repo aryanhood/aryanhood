@@ -2,9 +2,9 @@
 
 **Applied AI & Software Engineer**
 
-I have my B.Tech background in robotics, data science, and AI — building software for machines that operate in the physical world. I have personal interests in automobile, autonomous vehicles, and drones, and the engineering that sits between in real-world action.
+I have my B.Tech background in robotics, data science, and AI — building software for machines that operate in the physical world. I have personal interests in automobile, autonomous vehicles, drones, and the engineering that sits between in real-world action.
 
-My background keeps me rooted in first principles, and I learn fastest by building and shipping. Currently, I am open to full-time opportunities and actively engaged with the open-source [Eclipse S-CORE Lifecycle](https://github.com/eclipse-score/lifecycle) repository.
+Currently, I am open to full-time opportunities and actively engaged with the open-source [Eclipse S-CORE Lifecycle](https://github.com/eclipse-score/lifecycle) repository.
 
 ### Recent Work — [Aero-Agent](https://github.com/aryanhood/drone-incident-agent)
 
