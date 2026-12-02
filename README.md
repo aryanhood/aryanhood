@@ -6,13 +6,13 @@ I have my B.Tech background in robotics, data science, and AI — building softw
 
 Currently, I am open to full-time opportunities and actively engaged with the open-source [Eclipse S-CORE Lifecycle](https://github.com/eclipse-score/lifecycle) repository.
 
-### Recent Work — [Aero-Agent](https://github.com/aryanhood/drone-incident-agent)
+### Recent Work — [DroneOps X2](https://github.com/aryanhood/drone-incident-agent)
 
-[![Aero-Agent](https://raw.githubusercontent.com/aryanhood/drone-incident-agent/main/assets/screenshots/01_verified_incident.png)](https://github.com/aryanhood/drone-incident-agent)
+[![DroneOps X2](https://raw.githubusercontent.com/aryanhood/drone-incident-agent/main/assets/screenshots/01_live_ops_light.png)](https://github.com/aryanhood/drone-incident-agent)
 
-An offline, on-premises autonomous Drone-in-a-Box incident response console that verifies site alarms across large industrial facilities.
+An air-gapped, first-principles autonomous Drone-in-a-Box incident response and robotics platform built with Python (FastAPI), React + TypeScript, ROS 2 (`rclpy` / `rosbridge`), and pure-Python closed-loop MAVLink v2.
 
-It prevents unsafe flights, camera-glare blind spots, and repeat false alarms by combining hard pre-flight wind and geofence gates with GPS-pinned site memory and a simple mission debugger.
+It pairs deterministic pre-flight safety and physics gates — 3D ENU A\* no-fly-zone routing, 2D wind-triangle and 6S LiPo voltage-sag energy budgets, GNSS 3D/VDOP, EKF/IMU/vibration, per-cell BMS, RF SNR/PDR, and AGL datum separation — with closed-loop MAVLink v2 / ROS 2 execution (SHA-256 packet signing, `COMMAND_ACK`, hardware geofence upload), optical GSD + thermal glare recovery, GPS-pinned spatial memory, and a tamper-evident SHA-256 audit ledger.
 
 ---
 
