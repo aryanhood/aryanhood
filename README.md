@@ -10,9 +10,9 @@ Currently, I am open to full-time opportunities and actively engaged with the op
 
 [![DroneOps X2](https://raw.githubusercontent.com/aryanhood/drone-incident-agent/main/assets/screenshots/01_live_ops_light.png)](https://github.com/aryanhood/drone-incident-agent)
 
-A calm, map-first control screen for autonomous security drones at large industrial sites — built so any operator can check an alert, verify flight safety, watch the drone, and review what it saw in seconds without technical clutter.
+A map-first control screen for autonomous security drones at large industrial sites — built so any operator can check an alert, verify flight safety, watch the drone, and review what it saw in seconds without technical clutter.
 
-Under the hood, it runs strict pre-flight weather, battery, GPS, and restricted-area checks before takeoff, switches to a heat camera when sun glare blocks the view, remembers routine normal spots to stop repeat false alarms, and works with both a built-in practice simulator and real drone flight controllers.
+The goal is to perform pre-flight weather, battery, GPS, and surrounding area checks before takeoff, switches to a heat camera when sun glare blocks the view, remembers routine normal spots to stop repeat false alarms, and works with both a built-in practice simulator and real drone flight controllers.
 
 ---
 
