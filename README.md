@@ -10,9 +10,9 @@ Currently, I am open to full-time opportunities and actively engaged with the op
 
 [![DroneOps X2](https://raw.githubusercontent.com/aryanhood/drone-incident-agent/main/assets/screenshots/01_live_ops_light.png)](https://github.com/aryanhood/drone-incident-agent)
 
-An air-gapped, first-principles autonomous Drone-in-a-Box incident response and robotics platform built with Python (FastAPI), React + TypeScript, ROS 2 (`rclpy` / `rosbridge`), and pure-Python closed-loop MAVLink v2.
+A calm, map-first control screen for autonomous security drones at large industrial sites — built so any operator can check an alert, verify flight safety, watch the drone, and review what it saw in seconds without technical clutter.
 
-It pairs deterministic pre-flight safety and physics gates — 3D ENU A\* no-fly-zone routing, 2D wind-triangle and 6S LiPo voltage-sag energy budgets, GNSS 3D/VDOP, EKF/IMU/vibration, per-cell BMS, RF SNR/PDR, and AGL datum separation — with closed-loop MAVLink v2 / ROS 2 execution (SHA-256 packet signing, `COMMAND_ACK`, hardware geofence upload), optical GSD + thermal glare recovery, GPS-pinned spatial memory, and a tamper-evident SHA-256 audit ledger.
+Under the hood, it runs strict pre-flight weather, battery, GPS, and restricted-area checks before takeoff, switches to a heat camera when sun glare blocks the view, remembers routine normal spots to stop repeat false alarms, and works with both a built-in practice simulator and real drone flight controllers.
 
 ---
 
