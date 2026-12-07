@@ -6,13 +6,13 @@ I have my B.Tech background in robotics, data science, and AI — building softw
 
 Currently, I am open to full-time opportunities and actively engaged with the open-source [Eclipse S-CORE Lifecycle](https://github.com/eclipse-score/lifecycle) repository.
 
-### Recent Work — [DroneOps X2](https://github.com/aryanhood/drone-incident-agent)
+### Recent Work — [SkyCrew Platform](https://github.com/aryanhood/aryanhood-skycrew-platform)
 
-[![DroneOps X2](https://raw.githubusercontent.com/aryanhood/drone-incident-agent/main/assets/screenshots/01_live_ops_light.png)](https://github.com/aryanhood/drone-incident-agent)
+[![SkyCrew Platform](https://raw.githubusercontent.com/aryanhood/aryanhood-skycrew-platform/main/assets/dashboard_live_ops.png)](https://github.com/aryanhood/aryanhood-skycrew-platform)
 
-A map-first control screen for autonomous security drones at large industrial sites — built so any operator can check an alert, verify flight safety, watch the drone, and review what it saw in seconds without technical clutter.
+Multi-agent autonomous drone system that plans missions from plain English using RAG, enforces safety rules with human approval, avoids obstacles in flight, and inspects aerial photos with a fine-tuned VLM.
 
-The goal is to perform pre-flight weather, battery, GPS, and surrounding area checks before takeoff, switches to a heat camera when sun glare blocks the view, remembers routine normal spots to stop repeat false alarms, and works with both a built-in practice simulator and real drone flight controllers.
+**Tools:** Python, LangGraph, LangChain, Pinecone, PyTorch, Hugging Face, Gemini, Qwen2-VL, LangSmith, FastAPI, MAVSDK, PX4, Docker, Terraform, AWS
 
 ---
 
